@@ -1,9 +1,48 @@
-# Python for Algorithms, Data-Structures, and Interviews!
-#### Welcome to the repository for the Udemy Course: Python for Algorithms, Data Structures, and Interviews!
+# Python for Algorithms, Data Structures, and Interviews
 
-This is the ultimate course in preparing you for your technical interviews and landing the job of your dreams!
+Study notes and notebooks for practicing Python data structures, algorithms, recursion, sorting, searching, and technical interview questions.
 
-Get the entire course, including full video content, solution walkthroughs, discussion forums, instructor support, 
-and much more for only $20 by using the [discount link](https://www.udemy.com/python-for-data-structures-algorithms-and-interviews/?couponCode=github_discount)!
+## What Is Included
 
+- Algorithm analysis and Big O notebooks
+- Array sequence interview problems
+- Stack, queue, and deque implementations
+- Recursion practice and solutions
+- Sorting and searching implementations
+- Mock interview question sets
+- Personal practice notebooks
 
+## Repository Structure
+
+```text
+.
+├── Algorithm Analysis and Big O/
+├── Array Sequences/
+├── Recursion/
+├── Sorting and Searching/
+├── Stacks, Queues and Deques/
+├── Mock Interviews/
+├── Practice.ipynb
+└── Reflect Notes.ipynb
+```
+
+## Suggested Study Flow
+
+1. Start with `Algorithm Analysis and Big O`
+2. Work through array and string interview problems
+3. Practice stacks, queues, and deques
+4. Review recursion and memoization
+5. Implement sorting and searching algorithms
+6. Attempt mock interview problems before reviewing solution notebooks
+
+## Run Locally
+
+```bash
+git clone https://github.com/sss2107/Python-for-Algorithms--Data-Structures--and-Interviews.git
+cd Python-for-Algorithms--Data-Structures--and-Interviews
+jupyter notebook
+```
+
+## Portfolio Note
+
+This repository is best treated as a learning archive rather than a polished software project. Keep it unpinned if the goal is to highlight applied AI, data science, and production engineering work.
